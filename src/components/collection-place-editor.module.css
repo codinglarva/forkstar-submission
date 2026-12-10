@@ -1,0 +1,80 @@
+.owner {
+  padding: 0 .875rem .7rem;
+}
+
+.editor {
+  margin-top: .55rem;
+  padding: .75rem;
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--soft-green);
+}
+
+.editor h3 {
+  margin: 0;
+  font-size: 1rem;
+  scroll-margin-block: 1rem;
+}
+
+.form, .preview {
+  display: grid;
+  gap: .65rem;
+  margin: .75rem 0 0;
+}
+
+.form label {
+  min-width: 0;
+  font-size: .85rem;
+  font-weight: 650;
+}
+
+.form label span, .preview dt span {
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 500;
+}
+
+.form input {
+  display: block;
+  width: 100%;
+  min-height: 2.6rem;
+  margin-top: .2rem;
+  padding: .4rem .55rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.coordinates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem;
+}
+
+.preview {
+  grid-template-columns: auto minmax(0, 1fr);
+  font-size: .85rem;
+}
+
+.preview dt {
+  font-weight: 650;
+}
+
+.preview dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .55rem;
+}
+
+.error {
+  margin-top: .55rem;
+  font-size: .85rem;
+}

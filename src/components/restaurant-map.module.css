@@ -1,0 +1,59 @@
+.markerName {
+  display: none;
+}
+
+.marker[aria-pressed="true"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: max-content;
+  min-width: 44px;
+  max-width: min(11rem, 50vw);
+  border-radius: 999px;
+}
+
+.markerNumber {
+  flex: 0 0 38px;
+  text-align: center;
+}
+
+.marker[aria-pressed="true"] .markerName {
+  display: block;
+  min-width: 0;
+  padding-inline-end: .7rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.previewMarker {
+  position: relative;
+  display: grid;
+  width: 34px;
+  height: 38px;
+  place-items: center;
+  pointer-events: none;
+}
+
+.previewMarker::before {
+  grid-area: 1 / 1;
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  border: 3px solid white;
+  border-radius: 50% 50% 50% 15%;
+  background: var(--pin);
+  box-shadow: 0 3px 8px color-mix(in srgb, var(--ink) 34%, transparent);
+  transform: rotate(-45deg);
+  content: "";
+}
+
+.previewMarker::after {
+  grid-area: 1 / 1;
+  z-index: 1;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  content: "";
+}
